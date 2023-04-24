@@ -1,4 +1,4 @@
-## 1.1 Question And Answer
+## 3.1 Question And Answer
 
 | Questions                                          | Answers                                                         | Objective | Function | Constraint |
 |----------------------------------------------------|-----------------------------------------------------------------|-----------|----------|------------|
@@ -15,7 +15,7 @@
 |10. What value should the iteration be fixed at?|30sec to 1min| |  |   |   | yes|
 |11. Do you want to have facilities for stopping or resetting alarm?|yes                                                |    | Yes  |  |  
 
-## 1.2 Basic survey and Requirements
+## 3.2 Basic survey and Requirements
 | SR.NO| Observations From Surveys | Requirements |
 | --- | --- | --- |
 | 1.| Product size | Upto 20*20cm |
@@ -25,7 +25,7 @@
 | 5.| Quality | Durable , portable and light weight |
 | 6.| Iteration | Fixed |
 
-## 1.3 Identifying Client's Objectives
+## 3.3 Identifying Client's Objectives
 | SR.NO | Objectives |
 | --- | --- |
 | 1. | Machine should be automatic. |
@@ -36,14 +36,14 @@
 | 6. | Machine should have moderate accuracy. |
 | 7. | Interoperability is not necessary. |
 
-## 1.4 Identify Constraints
+## 3.4 Identify Constraints
 | SR No | Constraints                                        |
 |-------|----------------------------------------------------|
 | 1     | Price should be from 3500-5000                     |
 | 2     | Numerical limit should be up to 999                |
 | 3     | Size should be around 20*20cm                      |
 | 4     | Iteration should be fixed at 30sec or 1 min        |
-## Establish functions
+##  3.5 Establish functions
 | SR No | Function                                             |
 |-------|------------------------------------------------------|
 | 1     | Indications like buzz, sound, vibration               |
