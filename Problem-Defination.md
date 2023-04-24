@@ -15,18 +15,15 @@
 |10. What value should the iteration be fixed at?|30sec to 1min| |  |   |   | yes|
 |11. Do you want to have facilities for stopping or resetting alarm?|yes                                                |    | Yes  |  |  
 
-
-
-
-
-
-
-
-
-
-
-
-
+##1.2 Basic survey and Requirements
+| SR.NO| Observations From Surveys | Requirements |
+| --- | --- | --- |
+| 1.| Product size | Upto 20*20cm |
+| 2.| Working of product | Automatic |
+| 3.| Budget | Rs 3500 to 6000 |
+| 4.| Numeric range in machine | 0 to 999 |
+| 5.| Quality | Durable , portable and light weight |
+| 6.| Iteration | Fixed |
 
 ## 1.3 Identifying Client's Objectives
 | SR.NO | Objectives |
