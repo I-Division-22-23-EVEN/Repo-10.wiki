@@ -43,5 +43,14 @@
 | 2     | Numerical limit should be up to 999                |
 | 3     | Size should be around 20*20cm                      |
 | 4     | Iteration should be fixed at 30sec or 1 min        |
+## Establish functions
+| SR No | Function                                             |
+|-------|------------------------------------------------------|
+| 1     | Indications like buzz, sound, vibration               |
+| 2     | Input number, reset number/skip indication, stop indication |
+| 3     | Easy operation and user-friendly                     |
+| 4     | Fixed duration of iteration                          |
+| 5     | Reset and stop functionalities                        |
+
 
 
