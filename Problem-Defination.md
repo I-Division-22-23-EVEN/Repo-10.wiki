@@ -52,5 +52,7 @@
 | 4     | Fixed duration of iteration                          |
 | 5     | Reset and stop functionalities                        |
 
-
+## Problem Definition
+Design an automatic mechanical counter, which is able to count till the specified number after a pre-declared iteration interval.
+The machine should be portable, durable and  user friendly. It should not exceed the size of 20×20 cm and should be made within the budget of Rs 3500 to 6000.It should be able to accept user intervention in terms of providing input, resetting/skipping alarm and to stop indications. It should also be able to provide an indication to show that it has reached the set number.
 
