@@ -28,3 +28,12 @@
 | 6. | Machine should have moderate accuracy. |
 | 7. | Interoperability is not necessary. |
 
+
+| SR No | Constraints                                        |
+|-------|----------------------------------------------------|
+| 1     | Price should be from 3500-5000                     |
+| 2     | Numerical limit should be up to 999                |
+| 3     | Size should be around 20*20cm                      |
+| 4     | Iteration should be fixed at 30sec or 1 min        |
+
+
