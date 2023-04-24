@@ -15,7 +15,7 @@
 |10. What value should the iteration be fixed at?|30sec to 1min| |  |   |   | yes|
 |11. Do you want to have facilities for stopping or resetting alarm?|yes                                                |    | Yes  |  |  
 
-##1.2 Basic survey and Requirements
+## 1.2 Basic survey and Requirements
 | SR.NO| Observations From Surveys | Requirements |
 | --- | --- | --- |
 | 1.| Product size | Upto 20*20cm |
