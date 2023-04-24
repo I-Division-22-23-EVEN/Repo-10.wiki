@@ -1,3 +1,5 @@
+
+
 | Questions                                          | Answers                                                         | Objective | Function | Constraint |
 |----------------------------------------------------|-----------------------------------------------------------------|-----------|----------|------------|
 | 1. What is the desired size of the product?        | 20X20 cm                                                        |        |          | Yes        |
@@ -8,7 +10,10 @@
 | 6. How many ways would you like to interact with the product? | Input number, reset number/skip indication and stop indication |        |yes          |        |
 | 7. User approach preferred?                         | Easy operation and user friendly                                |        |     yes   |         |
 | 8. Should the duration of iteration be fixed or varied? | Fixed to a specific number                                  |      |  yes        |        |
-| 9. What should be the budget for the product?        | Rs3500 to 6000                                                          |      |          | Yes        |
+| 9. What should be the budget for the product?        | Rs3500 to 6000                                                          |      |          | Yes        
+| 9. What should be the budget for the product?        | Rs3500 to 6000                                                          |      |          | Yes 
+|10. What value should the iteration be fixed at?|30sec to 1min| |  |   |   | yes|
+|11. Do you want to have facilities for stopping or resetting alarm?|yes                                                |    | Yes  |  |  
 
 
 
@@ -18,6 +23,12 @@
 
 
 
+
+
+
+
+
+## 1.3 Identifying Client's Objectives
 | SR.NO | Objectives |
 | --- | --- |
 | 1. | Machine should be automatic. |
@@ -28,7 +39,7 @@
 | 6. | Machine should have moderate accuracy. |
 | 7. | Interoperability is not necessary. |
 
-
+## Identify Constraints
 | SR No | Constraints                                        |
 |-------|----------------------------------------------------|
 | 1     | Price should be from 3500-5000                     |
