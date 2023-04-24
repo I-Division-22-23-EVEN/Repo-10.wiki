@@ -8,7 +8,7 @@
 | 6. How many ways would you like to interact with the product? | Input number, reset number/skip indication and stop indication |        |yes          |        |
 | 7. User approach preferred?                         | Easy operation and user friendly                                |        |     yes   |         |
 | 8. Should the duration of iteration be fixed or varied? | Fixed to a specific number                                  |      |  yes        |        |
-| 9. What should be the budget for the product?        | Rs3500                                                          |      |          | Yes        |
+| 9. What should be the budget for the product?        | Rs3500 to 6000                                                          |      |          | Yes        |
 
 
 
