@@ -6,7 +6,25 @@
 | 4. Should the product be portable?                 | Yes                                                             | Yes       |          |            |
 | 5. Type of indication desired?                     | Any indication like light/buzz/sound/vibration                   |        |   yes       |       |
 | 6. How many ways would you like to interact with the product? | Input number, reset number/skip indication and stop indication |        |yes          |        |
-| 7. User approach preffered?                         | Easy operation and user friendly                                |        |     yes   |         |
+| 7. User approach preferred?                         | Easy operation and user friendly                                |        |     yes   |         |
 | 8. Should the duration of iteration be fixed or varied? | Fixed to a specific number                                  |      |  yes        |        |
-| 9. What should be the budget of the product?        | Rs3500                                                          |      |          | Yes        |
-| 10. How do you prefer the input to be taken?         | Manual dial rotation/ Numeric keyboard/ Increase & decrease buttons | Yes       |          |         |
+| 9. What should be the budget for the product?        | Rs3500                                                          |      |          | Yes        |
+
+
+
+
+
+
+
+
+
+| SR.NO | Objectives |
+| --- | --- |
+| 1. | Machine should be automatic. |
+| 2. | Machine should be portable. |
+| 3. | Machine should have mechanical movement and display. |
+| 4. | Machine should have a brown or black color. |
+| 5. | Machine should require less maintenance. |
+| 6. | Machine should have moderate accuracy. |
+| 7. | Interoperability is not necessary. |
+
