@@ -1,4 +1,4 @@
-
+## 1.1 Question And Answer
 
 | Questions                                          | Answers                                                         | Objective | Function | Constraint |
 |----------------------------------------------------|-----------------------------------------------------------------|-----------|----------|------------|
@@ -39,7 +39,7 @@
 | 6. | Machine should have moderate accuracy. |
 | 7. | Interoperability is not necessary. |
 
-## Identify Constraints
+## 1.4Identify Constraints
 | SR No | Constraints                                        |
 |-------|----------------------------------------------------|
 | 1     | Price should be from 3500-5000                     |
