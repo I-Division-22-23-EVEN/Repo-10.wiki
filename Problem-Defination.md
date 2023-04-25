@@ -2,23 +2,23 @@
 
 | Questions                                          | Answers                                                         | Objective | Function | Constraint |
 |----------------------------------------------------|-----------------------------------------------------------------|-----------|----------|------------|
-| 1. What is the desired size of the product?        | 20X20 cm                                                        |        |          | Yes        |
-| 2. Should it be manual/automatic?                  | Automatic                                                       | Yes       |          |            |
-| 3. What is the limit of numerical entries?         | 0 to 999                                                        |       |          | Yes        |
-| 4. Should the product be portable?                 | Yes                                                             | Yes       |          |            |
-| 5. Type of indication desired?                     | Any indication like light/buzz/sound/vibration                   |        |   yes       |       |
-| 6. How many ways would you like to interact with the product? | Input number, reset number/skip indication and stop indication |        |yes          |        |
-| 7. User approach preferred?                         | Easy operation and user friendly                                |        |     yes   |         |
-| 8. Should the duration of iteration be fixed or varied? | Fixed to a specific number                                  |      |  yes        |        |
-| 9. What should be the budget for the product?        | Rs3500 to 6000                                                          |      |          | Yes        
-| 9. What should be the budget for the product?        | Rs3500 to 6000                                                          |      |          | Yes 
-|10. What value should the iteration be fixed at?|30sec to 1min| |  |   |   | yes|
-|11. Do you want to have facilities for stopping or resetting alarm?|yes                                                |    | Yes  |  |  
+| 1. What does the machine do?| Mechanical counting machine (counting)||Yes||
+| 2. What is the desired size of the product?        | 20X20 cm                                                        |        |          | Yes        |
+| 3. Should it be manual/automatic?                  | Automatic                                                       | Yes       |          |            |
+| 4. What is the limit of numerical entries?         | 0 to 999                                                        |       |          | Yes        |
+| 5. Should the product be portable?                 | Yes                                                             | Yes       |          |            |
+| 6. Do you need indication?                     | Yes                   |        |   yes       |       |
+| 7. How many ways would you like to interact with the product? | Input, reset and stop indication |        |yes          |        |
+| 8. User approach preferred?                         | Easy operation and user friendly                                |  Yes      |    |         |
+| 9. Should the duration of iteration be fixed or varied? | Fixed to a specific number                                  | Yes  |        |        |
+| 10. What should be the budget for the product?        | Rs 3500 to 6000                                                          |      |          | Yes 
+|11. What value should the iteration be fixed at?|30sec to 1min| |  |   |   | yes|
+|12. Do you want to have facilities for stopping or resetting alarm?|yes                                                |    | Yes  |  |  
 
 ## 3.2 Basic survey and Requirements
 | SR.NO| Observations From Surveys | Requirements |
 | --- | --- | --- |
-| 1.| Product size | Upto 20*20cm |
+| 1.| Product size | Up-to 20*20cm |
 | 2.| Working of product | Automatic |
 | 3.| Budget | Rs 3500 to 6000 |
 | 4.| Numeric range in machine | 0 to 999 |
@@ -31,10 +31,8 @@
 | 1. | Machine should be automatic. |
 | 2. | Machine should be portable. |
 | 3. | Machine should have mechanical movement and display. |
-| 4. | Machine should have a brown or black color. |
-| 5. | Machine should require less maintenance. |
-| 6. | Machine should have moderate accuracy. |
-| 7. | Interoperability is not necessary. |
+| 4. | Machine should require less maintenance. |
+
 
 ## 3.4 Identify Constraints
 | SR No | Constraints                                        |
@@ -48,9 +46,8 @@
 |-------|------------------------------------------------------|
 | 1     | Indications like buzz, sound, vibration               |
 | 2     | Input number, reset number/skip indication, stop indication |
-| 3     | Easy operation and user-friendly                     |
-| 4     | Fixed duration of iteration                          |
-| 5     | Reset and stop functionalities                        |
+| 3    | Fixed duration of iteration                          |
+| 4     | Reset and stop functionalities                        |
 
 ## Problem Definition
 Design an automatic mechanical counter, which is able to count till the specified number after a pre-declared iteration interval.
