@@ -1,6 +1,6 @@
 ``
 ***
-Activity 1
+Establishing functions
 | User Perspective Functions | Designer Perspective Functions |
 | -------------------------- | ------------------------------- |
 | It should allow me to set a number | The machine should accept the user input |
