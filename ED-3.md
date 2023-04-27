@@ -18,7 +18,7 @@ Activity 3
 
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | The machine should accept the user input | Manual dial rotation | Numeric keypad | Increase or decrease button | Electronic device |
+| 1 | The machine should accept the user input | Mechanical Timer dial ![Dial ](https://j9a8f3u9.rocketcdn.me/wp-content/uploads/2013/12/how-to-set-a-timer-on-a-boiler-1.jpg) | Numeric keypad ![Keypad](https://s3-ap-northeast-1.amazonaws.com/media.want.jp/C8/A5F23FE8D498C8/A5F23FE8D498C8_1_1000.webp)| Increase or decrease button ![increase/decrease buttons](https://m.media-amazon.com/images/I/81Ahk9w4AXL._SL1500_.jpg) | Phones ![phone timer](https://media.istockphoto.com/id/1001668734/vector/timer-application-ui-design-concept.jpg?s=612x612&w=0&k=20&c=vWj-U7CWIDaSsFxf4zid03hi6lfT1FKREir9LRBewwc=)|
 | 2 | The machine should start counting after receiving command | Rotating gears | LED | Digital counter | - |
 | 3 | - | - | - | - | - |
 | 4 | It should indicate the start and stop of counting | Buzzer | LED | Vibration | Beep |
