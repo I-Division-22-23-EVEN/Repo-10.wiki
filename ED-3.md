@@ -13,7 +13,9 @@ Activity 1
 |  | It should indicate when the number is reached |
 |  | Minimum works efficiently for 3 hours |
 |  | Forward counting |
+
 Activity 3
+
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | The machine should accept the user input | Manual dial rotation | Numeric keypad | Increase or decrease button | Electronic device |
