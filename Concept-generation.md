@@ -16,8 +16,7 @@ Establishing functions
 |  | Minimum works efficiently for 3 hours |
 |  | Forward counting |
 
-Activity 3
-
+### Selection of means
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | The machine should accept the user input | Mechanical Timer dial <img src="https://j9a8f3u9.rocketcdn.me/wp-content/uploads/2013/12/how-to-set-a-timer-on-a-boiler-1.jpg" width="100" height="100"/> | Numeric keypad <img src="https://s3-ap-northeast-1.amazonaws.com/media.want.jp/C8/A5F23FE8D498C8/A5F23FE8D498C8_1_1000.webp" width="100" height="100"/>| Increase or decrease button <img src="https://m.media-amazon.com/images/I/81Ahk9w4AXL._SL1500_.jpg" width="100" height="100"/> | Phones <img src="https://media.istockphoto.com/id/1001668734/vector/timer-application-ui-design-concept.jpg?s=612x612&w=0&k=20&c=vWj-U7CWIDaSsFxf4zid03hi6lfT1FKREir9LRBewwc=" width="100" height="100"/>|
@@ -29,5 +28,5 @@ Activity 3
 | 7 | Forward counting | Manual gear rotation <img src="https://i.ytimg.com/vi/lwt8QujQv5s/maxresdefault.jpg" width="100" height="100"/> | Automatic <img src="https://m.media-amazon.com/images/I/61af9Ylg20L._AC_UF894,1000_QL80_.jpg" width="100" height="100"/>| Electronically <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo9lwLE4lLwCCA2hubMouv7GmH73Sqt1V7Fw&usqp=CAU" width="100" height="100"/>| Flip rotation <img src="https://m.media-amazon.com/images/I/61nandysmCL._SY355_.jpg" width="100" height="100"/> |
 
 
-
-***
+### Function Tree
+![Function tree](file:///C:/Users/dpssa/OneDrive/Desktop/Screenshot%202023-04-28%20004911.jpg)
