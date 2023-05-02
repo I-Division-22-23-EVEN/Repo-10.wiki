@@ -34,13 +34,13 @@
 |            | Automatic                     | DATUM          |                                     |
 |            | Cost                          | DATUM          |                                   |
 |            | Portability                   | DATUM          |                                     |
-|------------|-------------------------------|----------------|-----------------------------------------------------------|
+|||||
 | 3          | Use of standard parts         | 5              | All parts are available easily in the market              |
 |            | Fixed iteration               | -5             | Not so easy, as the phone, Arduino have to be separately coded to be interdependent |
 |            | Easy operation and user friendly | -7           | |
 |            | Automatic                     | 6              |                                     |
 |            | Portability                   | 7              |                                     |
-|------------|-------------------------------|----------------|-----------------------------------------------------------|
+|||||
 | 4          | Use of standard parts         | 5              | All parts are available easily in the market              |
 |            | Fixed iteration               | 5              | Easy to fix iterationn                                      |
 |            | Easy operation and user friendly | -7           |                                  |
