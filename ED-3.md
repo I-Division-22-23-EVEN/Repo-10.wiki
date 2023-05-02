@@ -25,27 +25,26 @@
 |------------|-------------------------------|----------------|-----------------------------------------------------------|
 | 1          | Use of standard parts         | 5              | All parts are available easily in the market              |
 |            | Fixed iteration               | 5              | Easy to fix iteration                                      |
-|            | Easy operation and user friendly | -7           | [Justification missing]                                    |
-|            | Automatic                     | -6             | [Justification missing]                                    |
-|            | Cost                          | 4              | [Justification missing]                                    |
-|            | Portability                   | -7             | [Justification missing]                                    |
-|------------|-------------------------------|----------------|-----------------------------------------------------------|
+|            | Easy operation and user friendly | -7           |                                     |
+|            | Automatic                     | -6             |                                    |
+|            | Cost                          | 4              |                                    |
+|            | Portability                   | -7             | |
 | 2          | Use of standard parts         | DATUM          | All parts are available easily in the market except channel system |
 |            | Fixed iteration               | DATUM          | Easy to fix iteration                                      |
-|            | Automatic                     | DATUM          | [Justification missing]                                    |
-|            | Cost                          | DATUM          | [Justification missing]                                    |
-|            | Portability                   | DATUM          | [Justification missing]                                    |
+|            | Automatic                     | DATUM          |                                     |
+|            | Cost                          | DATUM          |                                   |
+|            | Portability                   | DATUM          |                                     |
 |------------|-------------------------------|----------------|-----------------------------------------------------------|
 | 3          | Use of standard parts         | 5              | All parts are available easily in the market              |
 |            | Fixed iteration               | -5             | Not so easy, as the phone, Arduino have to be separately coded to be interdependent |
-|            | Easy operation and user friendly | -7           | [Justification missing]                                    |
-|            | Automatic                     | 6              | [Justification missing]                                    |
-|            | Portability                   | 7              | [Justification missing]                                    |
+|            | Easy operation and user friendly | -7           | |
+|            | Automatic                     | 6              |                                     |
+|            | Portability                   | 7              |                                     |
 |------------|-------------------------------|----------------|-----------------------------------------------------------|
 | 4          | Use of standard parts         | 5              | All parts are available easily in the market              |
-|            | Fixed iteration               | 5              | Easy to fix iteration                                      |
-|            | Easy operation and user friendly | -7           | [Justification missing]                                    |
-|            | Automatic                     | 6              | [Justification missing]                                    |
-|            | Cost                          | -4             | [Justification missing]                                    |
-|            | Portability                   | 0              | [Justification missing]                                    |
+|            | Fixed iteration               | 5              | Easy to fix iterationn                                      |
+|            | Easy operation and user friendly | -7           |                                  |
+|            | Automatic                     | 6              |                                    |
+|            | Cost                          | -4             |                                     |
+|            | Portability                   | 0              |                                     |
 
