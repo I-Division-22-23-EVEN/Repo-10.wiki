@@ -13,11 +13,28 @@
 
 ### Interaction details
 
-|Interactions| Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 |
-|-|-------------|-------------|-------------|-------------|
-| Spatial|     |             |             |             |
-| Data |       |             |             |             |
-| Material |   |             |             |             |
+|Interactions| Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|------------|-------------|-------------|-------------|
+| Spatial|     |             |             | 
+| Data |       |             |             | 
+| Material |   |             |             |    
 
+|Interactions| Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|------------|-------------|-------------|-------------|
+| Spatial|     |             |             | 
+| Data |       |             |             | 
+| Material |   |             |             |    
+
+|Interactions| Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|------------|-------------|-------------|-------------|
+| Spatial|     |             |             | 
+| Data |       |             |             | 
+| Material |   |             |             |    
+
+|Interactions| Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|------------|-------------|-------------|-------------|
+| Spatial|     |             |             | 
+| Data |       |             |             | 
+| Material |   |             |             |    
 
 
