@@ -11,3 +11,18 @@
 | Sensor         | Off the shell (OTS) component  |                                                                      | 1   |                     |
 | Jumper wire    | Off the shell (OTS) component  | M-F                                                                  | 20  |                     |
 | Jumper wire    | Off the shell (OTS) component  | M-M                                                                  | 20  |                     |
+###MOTOR SIZING
+ mass of motor gear=2.6gm
+mass of left gear=2gm
+mass of right gear=1gm
+bar mass=2g
+mass of flap=3g =33gmfor 11 flaps
+net mass=41.6gm
+
+
+force=u*m*g
+     =0.0416*9.8*
+     =0.4076*u
+     =0.4076*0.5
+     =0.2038
+radius 0.1m
