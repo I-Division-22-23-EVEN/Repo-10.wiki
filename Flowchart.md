@@ -6,9 +6,9 @@
 | Flap           | Plastic                        | B=46,L=43,H=0.6                                                       | 33  |                     |
 | Holder         | pla                            | part 1 L=104,b=5.95,d=1.74, part 2 l=65.1,b=25.1,d=1.74. part 3 l=63.87,b=57.3 | 1   | 3D Printer          |
 | Front frame    | pla                            | part 1 l=112.2,b=60.8,d=1.2. part 2 l=104.9 ,b=4.9 ,d=1.5 part 3 l=100.1,b=10.2,d=1 p3 l=10.2  b=51.3,h=1.2 | 1   | 3D Printer          |
-| Stepper motor  | Off the shell (OTS) component  |                                                                      | 3   |                     |
+| Stepper motor  | Off the shell (OTS) component  |     28BYJ-48 Stepper Motor                                                                 | 3   |                     |
 | Microcontroller| Off the shell (OTS) component  |                                                                      | 1   |                     |
-| Sensor         | Off the shell (OTS) component  |                                                                      | 1   |                     |
+| Sensor         | Off the shell (OTS) component  | HALL EFFECT sensor                                                                     | 1   |                     |
 | Jumper wire    | Off the shell (OTS) component  | M-F                                                                  | 20  |                     |
 | Jumper wire    | Off the shell (OTS) component  | M-M                                                                  | 20  |                     |
 
@@ -46,3 +46,7 @@ torque =f*r
        =(0.2038*0.1*100)/9.8
 
        =0.2078kg-cm
+
+
+
+### stepper motor required is 28BYJ-48 Stepper Motor
