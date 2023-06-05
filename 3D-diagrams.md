@@ -24,3 +24,6 @@
 Before electronic parts
 ![assembly image](https://github.com/I-Division-22-23-EVEN/Repo-10/assets/130800570/410f8e65-79b9-497d-bbfa-1281debaaac7)
 ### 9)complete assembly
+
+
+[File for all 3d parts](https://github.com/I-Division-22-23-EVEN/Repo-10/blob/main/3D%20DIAGRAMS%20zip.zip)
