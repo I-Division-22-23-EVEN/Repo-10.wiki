@@ -61,8 +61,8 @@ Si unit for unit embodied and total embodied energy is MJ/kg usually
 | LEFT GEAR      | CARDBOARD   | 0.041  | 0.041  | 0.011  | 0.00000574    | 0.004592     |3| 0.00001722      | 0.013776       | 100|1.3776|
 | FOAM BOARD     | FOAM BOARD | 0.6069 | 0.6069 | 0.001  | 0.0003716     | 0.02265276   |1| 0.0003716       | 0.02265276 |100|1.9239356|
 | NUTS AND BOLTS | |  || | || 0.005 | 34| ||6.596|
-| L CLAMPS       | ALUMINUM    | 0.025  | 0.025  | 0.01   | 0.0000125     | 0.096875     |8| 0.0001| 0.775| 10| 7.75|
-|                |             |        |        |        |               |              |          |                 |                | NET EMBODIED ENERGY| 28.835564016|
+| L CLAMPS       | ALUMINUM    | 0.025  | 0.025  | 0.01   | 0.0000125     | 0.033875     |8| 0.0001| 0.271| 10| 2.71|
+|                |             |        |        |        |               |              |          |                 |                | NET EMBODIED ENERGY| 23.795|
 
 ### Reductions in Embodied energy:
 
